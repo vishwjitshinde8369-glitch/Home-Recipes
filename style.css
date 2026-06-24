@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 100%;
+    background: url(aa.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    font-family: sans-serif;
+}
+.navbar{
+    width: 95%;
+    height: auto;
+    margin-left: 30px;
+
+}
+.logo{
+    color:  #ff7200;
+    font-size: 40px;
+    font-family: cursive;
+    float: left;
+    padding-top: .6%;
+    cursor: pointer;
+    position: .3s ease;
+
+}
+.logo:hover{
+    color: aqua;
+}
+.menu{
+    width: 600px;
+    float: left;
+    height: 70px;
+}
+ul{
+    float: left;
+    display: flex;
+    padding-top: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 14%;
+
+}
+ul li{
+    list-style: none;
+    margin-left: 60px;
+    font-family: 16px;
+}
+ul  li a{
+    text-decoration: none;
+    color: #fff;
+    padding: 5px 20px;
+    border: 1px solid transparent;
+    transition: .3s ease;
+}
+ul li a:hover{
+    background-color: #fff;
+    color: #000
+}
+
+ 
+ .title{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+ }
+ .title h1{
+    cursor: pointer;
+    font-family: Arial;
+    color: #fff;
+    font-size: 85px;
+    position: .3s ease;
+ }
+ .title h1:hover{
+    color: #ff7200;
+ }
+
+.button{
+    position: absolute;
+    top: 51%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.btn{
+    color: #fff;
+    padding: 5px 20px;
+    font-size: 18px;
+    border: 1px solid #fff;
+    transition: .3s ease;
+
+}
+.btn:hover{
+    background-color: #fff;
+    color: #000000;
+}
